@@ -889,7 +889,7 @@ function messages(){
   '<div class="msgs">'+cards+'</div>');
 }
 function games(){
- var gl=[['treats','Treat catch'],['fling','Ball fling'],['quest','Puppy quest'],['dino','Dino hop'],['maze','Bone maze'],['roll','Roll trail'],['draw','Drawing board']];
+ var gl=[['treats','Treat catch'],['fling','Ball fling'],['quest','Meiky\'s quest'],['dino','Dino hop'],['maze','Bone maze'],['roll','Roll trail'],['draw','Drawing board']];
  var chips=gl.map(function(t){return '<button type="button" class="chip" data-game="'+t[0]+'" aria-pressed="'+(gameSel===t[0])+'">'+t[1]+'</button>'}).join('');
  function panel(k,id,start,label,tools,h){return '<div class="gpanel" data-gp="'+k+'"><p class="gstat" id="'+id+'">'+start+'</p><canvas class="stage" id="cv_'+k+'" width="600" height="'+(h||380)+'" aria-label="'+label+'"></canvas>'+(tools||'')+'</div>'}
  function hold(a,l){return '<button type="button" class="btn hold" data-hold="'+a+'">'+l+'</button>'}
