@@ -1040,9 +1040,7 @@ render();
 
 (async function(){
  try{
-  if(!window.claude||!window.claude.use){local=true;canEdit=true;render();return}
-  var res=await Promise.all([window.claude.use('artifact'),window.claude.use('user')]);
-  if(res[0]&&res[1]&&await res[1].canEdit()){canEdit=true;render();}
+  /* editing disabled */
  }catch(e){}
 })();
 })();
