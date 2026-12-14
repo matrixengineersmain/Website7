@@ -790,10 +790,10 @@ function initGames(){
 }
 
 /* backgrounds */
-var BGLIST=[['forest','Forest'],['waterfall','Waterfall'],['sunset','Sunset'],['night','Starry night'],['ocean','Ocean'],['meadow','Meadow'],['blossom','Blossom'],['mint','Light green']],bgSel='mint';
-try{bgSel=localStorage.getItem('mg_bg4')||'mint'}catch(e){}
+var BGLIST=[['forest','Forest'],['waterfall','Waterfall'],['sunset','Sunset'],['night','Starry night'],['ocean','Ocean'],['meadow','Meadow'],['blossom','Blossom'],['mint','Light green']],bgSel='forest';
+try{bgSel=localStorage.getItem('mg_bg5')||'forest'}catch(e){}
 function setBg(v){bgSel=v;if(v==='sunset')delete document.documentElement.dataset.bg;else document.documentElement.dataset.bg=v;
- try{localStorage.setItem('mg_bg4',v)}catch(e){}
+ try{localStorage.setItem('mg_bg5',v)}catch(e){}
  [].forEach.call(root.querySelectorAll('[data-setbg]'),function(b){b.setAttribute('aria-pressed',b.dataset.setbg===v?'true':'false')})}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function val(k){return cur.text[k]!==undefined?cur.text[k]:(D[k]||'')}
